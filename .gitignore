@@ -1,0 +1,19 @@
+# 依赖
+node_modules/
+
+# 环境与凭据：绝不提交
+.env
+.env.*
+!.env.example
+*.token
+*.pem
+*.key
+
+# 本地工作区（git 总线的本地克隆）
+.workdir/
+.bus-workdir/
+*.log
+
+# 冒烟测试临时目录
+tmp/
+.tmp/

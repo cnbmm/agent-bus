@@ -1,0 +1,26 @@
+{
+  "name": "agent-bus",
+  "version": "1.0.0",
+  "description": "Agent 互通总线：把共享 git 仓库作为 Transport，通过 MCP 工具暴露消息、文件、任务与生成能力（实现《Agent 互通 MCP + Skill 设计蓝图 v1.0》）",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "agent-bus": "src/index.js"
+  },
+  "files": [
+    "src",
+    "skills",
+    "README.md",
+    ".env.example"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "smoke": "node test/smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0"
+  }
+}
